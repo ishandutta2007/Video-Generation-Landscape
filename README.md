@@ -63,6 +63,7 @@ Most modern video generation workflows utilize node-based interfaces for maximum
 | Product | Type | Key Capabilities | Pricing / Free Tier |
 | :--- | :--- | :--- | :--- |
 | **[Seedream AI Studio](https://seedream4.video)** | SaaS Web Platform | Image generation with Seedream 5.0/4.5/4.0 + 1-click video animation with Kling 2.1 | Freemium (Free tier available with daily credits; paid plans for higher resolution & generation concurrency) |
+| **[LobbyClip](https://www.lobbyclip.com/)** | Proprietary SaaS Web App | Two photos of friends, couples or pets to Hotel Lobby-style duo clips; 1–15-second 480p/720p MP4 export | One-time video purchases or prepaid credits; separate free PNG layout preview; eligible Google accounts may receive one lifetime 3-second 480p trial, subject to hours/capacity |
 
 ---
 
